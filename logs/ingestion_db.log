@@ -1,0 +1,8 @@
+2026-12-25 18:30:25,107 - INFO - Ingesting begin_inventory.csv into database.
+2026-12-25 18:30:26,825 - INFO - Ingesting end_inventory.csv into database.
+2026-12-25 18:30:34,042 - INFO - Ingesting purchases.csv into database.
+2026-12-25 18:30:59,862 - INFO - Ingesting purchase_prices.csv into database.
+2026-12-25 18:31:21,993 - INFO - Ingesting sales.csv into database.
+2026-12-25 18:36:08,852 - INFO - Ingesting vendor_invoice.csv into database.
+2026-12-25 18:36:09,172 - INFO - ----------Data ingestion completed---------.
+2026-12-25 18:36:09,172 - INFO - Data ingestion completed in 5.740359326203664 minutes.
